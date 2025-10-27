@@ -1,0 +1,54 @@
+body {
+    user-select: none;
+}
+
+
+
+#cardContainer {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.card {
+    width: 80px;
+    height: 120px;
+
+    border-radius: 8px;
+    background-color: #f0f0f0;
+    font-size: 30px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s;
+}
+
+.card.selected {
+    background-color: #ffcc00;
+    border-color: #ff8c00;
+    transform: scale(1.05);
+}
+
+#title {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#targetNumberBox {
+    font-size: 25px;
+}
+
+#startButton {
+    background-color: black;
+    color: white;
+    font-size: 25px;
+}
+
+#noAnswerButton {
+    border: none;
+    font-size: 20px;
+}
